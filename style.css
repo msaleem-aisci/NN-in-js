@@ -1,0 +1,41 @@
+ body {
+     font-family: Arial;
+     background: #f2f2f2;
+     text-align: center;
+ }
+
+ canvas {
+     background: white;
+     border: 1px solid #999;
+ }
+
+ .container {
+     display: flex;
+     justify-content: center;
+     gap: 10px;
+ }
+
+ .controls {
+     margin: 10px;
+ }
+
+ input {
+     width: 70px;
+     padding: 4px;
+ }
+
+ .log {
+     width: 350px;
+     height: 500px;
+     overflow-y: auto;
+     background: #fff;
+     border: 1px solid #aaa;
+     font-size: 12px;
+     padding: 6px;
+     text-align: left;
+ }
+
+ #predictionText {
+     font-weight: bold;
+     color: #333;
+ }

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Single Neuron</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Decision Boundary Learning</h2>
+
+    <div class="controls">
+        Max Epochs:
+        <input id="maxEpochs" type="number" value="10" min="1">
+        <button onclick="train()">Train</button>
+        <button onclick="reset()">Reset</button>
+    </div>
+
+    <div class="container">
+        <!-- Data Canvas -->
+        <canvas id="dataCanvas" width="500" height="500"></canvas>
+
+        <!-- Scrollable Loss Graph -->
+        <div style="width:330px; height:510px; overflow-x:auto; border:1px solid #aaa;">
+            <canvas id="lossCanvas" height="500"></canvas>
+        </div>
+
+        <!-- Text Log -->
+        <div class="log" id="logBox"></div>
+    </div>
+
+    <p>
+        Epoch: <b id="epoch">0</b> |
+        Loss: <b id="loss">0</b>
+    </p>
+<div style="
+  width: 260px;
+  margin: 10px auto;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #aaa;
+  font-size: 14px;
+">
+  <b>Live Parameters</b><br><br>
+  W1: <span id="w1val">0</span><br>
+  W2: <span id="w2val">0</span><br>
+  B : <span id="bval">0</span>
+</div>
+
+    <div id="predictionText"></div>
+
+    <div class="controls">
+        <b>Test Sample</b><br>
+        x1 <input id="tx1" type="number" step="0.1">
+        x2 <input id="tx2" type="number" step="0.1">
+        <button onclick="testSample()">Predict</button>
+    </div>
+<script src="index.js"></script>
+
+</body>
+
+</html>
